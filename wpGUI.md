@@ -8,4 +8,4 @@ Zum Einsatz kommt eine Anlehnung an Googles [Material Design](https://material.g
 
 ## Elemente
 
-[[wpGUI_button]]
+[[wpGUI_button|Button]]
