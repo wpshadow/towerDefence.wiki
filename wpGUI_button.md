@@ -9,3 +9,9 @@ ist der Text breiter als der Button, wird beim **Anlegen** oder **Updaten** des 
 * **Buttons sind bei Animationsstufe Inactive 20 pixel schmäler als die angegebene Breite** <br>
 dieser Fall trifft zu, wenn die Button - Animationen aktiviert sind <br>
 die Deaktivierung kann in den wpGUI_settings durchgeführt werden
+
+* **Texte** <br>
+die Buttons müssen min. 1 Buchstaben oder eine Zahl enthalten
+
+## ToDo
+# Bilder möglich statt Textinformationen
