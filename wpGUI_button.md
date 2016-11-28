@@ -16,4 +16,7 @@ die Buttons müssen min. 1 Buchstaben oder eine Zahl enthalten
 ## ToDo
 1. **Bilder möglich statt Textinformationen** <br>
 in diesem Fall werden Texte alternativ darüber geschrieben, falls diese vorhanden sind
-2. 
+
+## Ticket - Liste
+
+https://github.com/wpshadow/towerDefence/issues/1
