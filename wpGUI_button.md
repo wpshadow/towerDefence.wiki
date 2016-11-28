@@ -6,4 +6,6 @@ Der Button ist, wie der Name an sich schon sagt, ein Knopf - Element. Klickt man
 Min. Größe = Textbreite <br>
 ist der Text breiter als der Button, wird beim **Anlegen** oder **Updaten** des Buttons die Mindestbreite überprüft
 
-* **Buttons sind bei Animationsstufe Inactive 20 pixel schmäler als die angegebene Breite**
+* **Buttons sind bei Animationsstufe Inactive 20 pixel schmäler als die angegebene Breite** <br>
+dieser Fall trifft zu, wenn die Button - Animationen aktiviert sind <br>
+die Deaktivierung kann in den wpGUI_settings durchgeführt werden
