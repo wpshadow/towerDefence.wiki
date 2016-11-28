@@ -2,7 +2,7 @@
 Der Button ist, wie der Name an sich schon sagt, ein Knopf - Element. Klickt man auf diesen drauf, gibt er über die Callback - Funktion die Information zurück, dass er gedrückt wurde.
 
 ## Spezifikation
-* Buttons haben eine Mindestgröße {{break}}
+* Buttons haben eine Mindestgröße <br>
 Min. Größe = Textbreite {{break}}
 ist der Text breiter als der Button, wird beim **Anlegen** oder **Updaten** des Buttons die Mindestbreite überprüft
 
