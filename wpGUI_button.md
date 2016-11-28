@@ -3,4 +3,7 @@ Der Button ist, wie der Name an sich schon sagt, ein Knopf - Element. Klickt man
 
 ## Spezifikation
 * Buttons haben eine Mindestgröße
-* * Min. Größe = Textbreite
+Min. Größe = Textbreite
+ist der Text breiter als der Button, wird beim **Anlegen** oder **Updaten** des Buttons die Mindestbreite überprüft
+
+* 
