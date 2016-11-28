@@ -14,4 +14,6 @@ die Deaktivierung kann in den wpGUI_settings durchgeführt werden
 die Buttons müssen min. 1 Buchstaben oder eine Zahl enthalten
 
 ## ToDo
-# Bilder möglich statt Textinformationen
+1. Bilder möglich statt Textinformationen
+* in diesem Fall werden Texte alternativ darüber geschrieben, falls diese vorhanden sind
+2. 
