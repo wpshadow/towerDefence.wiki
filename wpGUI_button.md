@@ -15,8 +15,12 @@ die Buttons müssen min. 1 Buchstaben oder eine Zahl enthalten
 
 ## Values
 
+* text$
+* textAllignment
 * positionX
 * positionY
+* length
+* width
 
 ## ToDo
 1. **Bilder möglich statt Textinformationen** <br>
