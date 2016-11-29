@@ -13,6 +13,11 @@ die Deaktivierung kann in den wpGUI_settings durchgeführt werden
 * **Texte** <br>
 die Buttons müssen min. 1 Buchstaben oder eine Zahl enthalten
 
+## Values
+
+* positionX
+* positionY
+
 ## ToDo
 1. **Bilder möglich statt Textinformationen** <br>
 in diesem Fall werden Texte alternativ darüber geschrieben, falls diese vorhanden sind
