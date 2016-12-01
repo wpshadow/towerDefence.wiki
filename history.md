@@ -9,4 +9,4 @@ AnimationsSpeed Global und AnimationsSpeed Button getrennt
 AnimationsSettings Funktion hinzugefügt<br>
 Button Animationen Aktivierung/Deaktivierung hinzugefügt
 
-** Alles, was vor dem letzten Datum liegt zählt nicht **
+**Alles, was vor dem letzten Datum liegt zählt nicht**
