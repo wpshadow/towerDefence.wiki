@@ -2,4 +2,10 @@
 
 * debugModus
 
-{|debugModus|Inhalt|}
+{|
+| Zelle 1
+| Zelle 2
+|-
+| Zelle 3
+| Zelle 4
+|}
