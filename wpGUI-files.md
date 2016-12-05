@@ -1,11 +1,10 @@
 ## wpGUIinit.ini
 
-* debugModus
+* debugModus<br>
+aktiviert den internen
 
-{|
-| Zelle 1
-| Zelle 2
-|-
-| Zelle 3
-| Zelle 4
-|}
+* animationGlobal<br>
+
+* animationButton<br>
+
+* animationButtonTimer<br>
