@@ -1,10 +1,12 @@
 ## wpGUIinit.ini
 
-* debugModus<br>
+* **debugModus**<br>
 aktiviert den internen
 
-* animationGlobal<br>
+* **animationGlobal**<br>
 
-* animationButton<br>
+* **animationGlobalTimer**<br>
 
-* animationButtonTimer<br>
+* **animationButton**<br>
+
+* **animationButtonTimer**<br>
