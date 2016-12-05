@@ -1,7 +1,8 @@
 ## v0.1 - Eru
 
 * **05.12.2016**<br>
-
+Animation & Animationstimer zu wpGUIinit.ini hinzugefügt<br>
+Animation & Animationstimer in Loader hinzugefügt
 
 * **04.12.2016**<br>
 wpGUIinit.ini - File hinzugefügt<br>
