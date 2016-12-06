@@ -1,5 +1,12 @@
 ## v0.1 - Eru
 
+* **06.12.2016**<br>
+Animation in wpGUIinit.ini begrenzt auf true/false<br>
+Animationstimer in wpGUIinit.ini begrenzt auf 0 - 10 sek.<br>
+wpGUI - Initialisierungsreihenfolge gefixt<br>
+wpGUI - Initialisierung angepasst<br>
+Textposition in Button rechtsbündig korrekt positioniert
+
 * **05.12.2016**<br>
 Animation & Animationstimer zu wpGUIinit.ini hinzugefügt<br>
 Animation & Animationstimer in Loader hinzugefügt
