@@ -29,3 +29,4 @@ https://www.materialpalette.com/blue-grey/grey
 * Straße
 * Büsche
 * Bäume
+* Wasser
