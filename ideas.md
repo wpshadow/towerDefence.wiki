@@ -10,8 +10,13 @@ https://www.materialpalette.com/blue-grey/grey
 * Anzahl der Hausbewohner wird visuell durch Lichter im Haus angezeigt
 * Anzahl der Hausbewohner wird bei Mouseover im Menü angezeigt
 * Bevölkerung flieht vor dem Feind, d.h. Bewohner wechseln von einem Haus in das Nächste
+* Bevölkerung flieht zu einer Evakuierungsstation, falls vorhanden
+* Gebäude abriegelbar, d.h. kein Bewohner betritt das Gebäude
+* Abgeriegelte Gebäude werden durch ein rotes Signal darüber visualisiert
 
 ---
 
 ### Evakuierung
 * Evakuierungsstation als eigenes Gebäude
+* Evakuierungsstation evakuieren einzelne Personen in einem bestimmten Umkreis
+* Ist das Gebäude voll, wird eine Minirakete gestartet, die die Bevölkerung von der Karte weg bringt
