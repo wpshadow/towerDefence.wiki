@@ -30,3 +30,11 @@ https://www.materialpalette.com/blue-grey/grey
 * Büsche
 * Bäume
 * Wasser
+
+---
+
+### Drohne
+* die Drohne bewegt sich frei über die gesamte Karte
+* sie kann von Gegnern beschossen werden
+* wird die Drohne zerstört, wird eine neue geschickt
+* Dauer der neuen Drohne Default 1min
