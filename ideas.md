@@ -38,3 +38,4 @@ https://www.materialpalette.com/blue-grey/grey
 * sie kann von Gegnern beschossen werden
 * wird die Drohne zerstört, wird eine neue geschickt
 * Dauer der neuen Drohne Default 1min
+* Upgrades reduzieren die Respawn - Zeit
