@@ -1,7 +1,10 @@
 ## v0.1 - Eru
 
 * **08.12.2016**<br>
-
+Animationstimer für Button gesetzt<br>
+Animationsaktivierung für Timer für Button gesetzt<br>
+Animationsdistanz Button gesetzt<br>
+Text - Positionierung Y wird jetzt korrekt berechnet
 
 * **06.12.2016**<br>
 Animation in wpGUIinit.ini begrenzt auf true/false<br>
