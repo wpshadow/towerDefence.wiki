@@ -1,5 +1,8 @@
 ## v0.1 - Eru
 
+* **08.12.2016**<br>
+
+
 * **06.12.2016**<br>
 Animation in wpGUIinit.ini begrenzt auf true/false<br>
 Animationstimer in wpGUIinit.ini begrenzt auf 0 - 10 sek.<br>
