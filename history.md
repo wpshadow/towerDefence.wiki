@@ -4,7 +4,10 @@
 Animationstimer für Button gesetzt<br>
 Animationsaktivierung für Timer für Button gesetzt<br>
 Animationsdistanz Button gesetzt<br>
-Text - Positionierung Y wird jetzt korrekt berechnet
+Text - Positionierung Y wird jetzt korrekt berechnet<br>
+Text - Ausrichtung Links Funktion<br>
+Text - Ausrichtung Mitte Funktion<br>
+Text - Ausrichtung Rechts Funktion
 
 * **06.12.2016**<br>
 Animation in wpGUIinit.ini begrenzt auf true/false<br>
