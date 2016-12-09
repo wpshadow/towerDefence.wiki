@@ -20,7 +20,7 @@ https://www.materialpalette.com/blue-grey/grey
 * Evakuierungsstation als eigenes Gebäude
 * Evakuierungsstation evakuieren einzelne Personen in einem bestimmten Umkreis
 * Ist das Gebäude voll, wird eine Minirakete gestartet, die die Bevölkerung von der Karte weg bringt
-* Evakuierung kann auch per Drohne erfolgen, jedoch werden die Leute hier einzeln hochgeholt und transportiert, was viel langsamer funktionieren muss als die Evakuierungsstation
+* Evakuierung kann auch per Drohne erfolgen, jedoch werden die Leute von der Drohne einzeln hochgeholt und transportiert, was viel langsamer funktionieren muss als die Evakuierungsstation
 
 ---
 
@@ -39,3 +39,7 @@ https://www.materialpalette.com/blue-grey/grey
 * wird die Drohne zerstört, wird eine neue geschickt
 * Dauer der neuen Drohne Default 1min
 * Upgrades reduzieren die Respawn - Zeit
+
+---
+
+### 
