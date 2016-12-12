@@ -21,6 +21,9 @@ https://www.materialpalette.com/blue-grey/grey
 * Evakuierungsstation evakuieren einzelne Personen in einem bestimmten Umkreis
 * Ist das Gebäude voll, wird eine Minirakete gestartet, die die Bevölkerung von der Karte weg bringt
 * Evakuierung kann auch per Drohne erfolgen, jedoch werden die Leute von der Drohne einzeln hochgeholt und transportiert, was viel langsamer funktionieren muss als die Evakuierungsstation
+* Evakuierungsstation hat einen kleinen "Flieger" der eine Person holt
+* Upgrade der Station führt zu bis zu 5 Flieger mit bis zu 5 Personen
+* je mehr Personen aufgenommen werden müssen, desto mehr Zeit wird in Anspruch genommen (1 sec. pro Person)
 
 ---
 
