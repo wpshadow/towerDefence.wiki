@@ -45,4 +45,9 @@ https://www.materialpalette.com/blue-grey/grey
 
 ---
 
-### 
+### Tageszeitenwechsel
+* Schattenwurf am Tag
+* Schatten liegen zwischen Gebäude und Underground
+* Schatten entsprechen der Größe des Gebäudes
+* geht die Sonne unter verschwinden die Schatten unter dem Gebäude
+* Polyvector - Test mit Farbanpassung
