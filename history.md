@@ -1,4 +1,9 @@
 ## v0.1 - Eru
+* **14.12.2016**<br>
+Polyvector - Prototyp für Tile - Visualisierung erstellt<br>
+Layer Modell mit Polyvector erfolgreich getestet<br>
+Farbanpassung mit Polyvector erfolgreich getestet<br>
+Farbverlauf für Tag/Nacht - Wechsel erfolgreich getestet
 
 * **08.12.2016**<br>
 Animationstimer für Button gesetzt<br>
