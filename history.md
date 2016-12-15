@@ -1,4 +1,10 @@
 ## v0.1 - Eru
+* **15.12.2016**<br>
+Label - Type fertig gestellt<br>
+Label Draw fertig gestellt<br>
+Label Initial Color erstellt<br>
+Label Draw erfolgreich getestet
+
 * **14.12.2016**<br>
 Polyvector - Prototyp für Tile - Visualisierung erstellt<br>
 Layer Modell mit Polyvector erfolgreich getestet<br>
