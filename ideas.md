@@ -51,3 +51,14 @@ https://www.materialpalette.com/blue-grey/grey
 * Schatten entsprechen der Größe des Gebäudes
 * geht die Sonne unter verschwinden die Schatten unter dem Gebäude
 * Polyvector - Test mit Farbanpassung
+
+---
+
+### Game Objekts
+* Enthalten eine eindeutige ID
+* Enthalten ein oder mehrere zugeordnete Sprites
+* Enthalten absolute X/Y Koordinate
+* Enthalten interne Layer, über die Elemente verschoben/rotiert werden können
+* Enthalten eigene Kollisionsabfrage/-rückmeldung
+* Sind auf Polyvector - Basis aufgebaut
+* Farbänderung der einzelnen Layer möglich
