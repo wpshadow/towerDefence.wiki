@@ -1,4 +1,4 @@
 # Tower Defence Wiki
 
-[[wpGUI]]
+[[wpGUI]]<br>
 [[ideas]]
