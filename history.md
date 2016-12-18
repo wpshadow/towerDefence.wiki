@@ -1,4 +1,11 @@
 ## v0.1 - Eru
+* **18.12.2016**<br>
+Background hinzugefügt<br>
+Background Initial Color erstellt<br>
+Background erfolgreich getestet<br>
+Rahmen erstellt<br>
+Rahmen erfolgreich getestet
+
 * **15.12.2016**<br>
 Label - Type fertig gestellt<br>
 Label Draw fertig gestellt<br>
