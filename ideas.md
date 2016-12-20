@@ -62,3 +62,8 @@ https://www.materialpalette.com/blue-grey/grey
 * Enthalten eigene Kollisionsabfrage/-rückmeldung
 * Sind auf Polyvector - Basis aufgebaut
 * Farbänderung der einzelnen Layer möglich
+
+---
+
+### Random Map Generator
+* große Karten (1000x1000) mit zufällig platzierten Geländearten und Gebäuden --> Konzept
