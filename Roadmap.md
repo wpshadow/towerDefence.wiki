@@ -1,6 +1,6 @@
 # v 0.1 | ERU
 * Basisversion wpGUI<br>
-* *Buttons<br>
+* * Buttons<br>
 Schalter<br>
 Label<br>
 Background<br>
