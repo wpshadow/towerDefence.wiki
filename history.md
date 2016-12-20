@@ -1,4 +1,7 @@
 ## v0.1 - Eru
+* **20.12.2016**<br>
+Buttons erfolgreich getestet<br>
+
 * **18.12.2016**<br>
 Background hinzugefügt<br>
 Background Initial Color erstellt<br>
