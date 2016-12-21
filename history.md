@@ -1,4 +1,10 @@
 ## v0.1 - Eru
+* **21.12.2016**<br>
+gfx Loader Prototyp erstellt<br>
+gfx Loader - Rotation hinzugefügt<br>
+gfx Loader mit einem File normal erfolgreich getestet<br>
+gfx Loader mit einem File mit Rotation erfolgreich getestet
+
 * **20.12.2016**<br>
 Buttons erfolgreich getestet<br>
 
