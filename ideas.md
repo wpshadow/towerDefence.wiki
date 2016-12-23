@@ -67,3 +67,10 @@ https://www.materialpalette.com/blue-grey/grey
 
 ### Random Map Generator
 * große Karten (1000x1000) mit zufällig platzierten Geländearten und Gebäuden --> Konzept
+
+---
+
+### Belichtung
+* Lichtquellen erleuchten in einem bestimmten Radius die Gebäude
+* Lichtwert manipulierbar über Polyvector Farbwert
+* Drohne funktioniert ebenfalls als Lichtquelle
