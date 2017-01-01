@@ -1,4 +1,9 @@
 ## v0.1 - Eru
+* **01.01.2017**<br>
+Namensbezeichner zu GUI - Elementen hinzugefügt<br>
+text$ - Änderungesfunktionen hinzugefügt<br>
+erfolgreich getestet
+
 * **21.12.2016**<br>
 gfx Loader Prototyp erstellt<br>
 gfx Loader - Rotation hinzugefügt<br>
