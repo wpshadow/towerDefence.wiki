@@ -4,6 +4,10 @@ Namensbezeichner zu GUI - Elementen hinzugefügt<br>
 text$ - Änderungesfunktionen hinzugefügt<br>
 erfolgreich getestet
 
+* **27.12.2016**<br>
+GameObjects hinzugefügt<br>
+Multilayer - Sprites und - Offset hinzugefügt
+
 * **21.12.2016**<br>
 gfx Loader Prototyp erstellt<br>
 gfx Loader - Rotation hinzugefügt<br>
