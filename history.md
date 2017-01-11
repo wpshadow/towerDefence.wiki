@@ -1,4 +1,12 @@
 ## v0.1 - Eru
+* **10.01.2017**<br>
+Bugfix durchgeführt <br>
+60fps wieder normal erreicht
+
+* **09.01.2017**<br>
+Multi Layer Objekte Aufruf hinzugefügt<br>
+bei 256 Objekten nur 3fps (Bug)
+
 * **01.01.2017**<br>
 Namensbezeichner zu GUI - Elementen hinzugefügt<br>
 text$ - Änderungesfunktionen hinzugefügt<br>
