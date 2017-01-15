@@ -1,4 +1,8 @@
 ## v0.1 - Eru
+* **16.01.2017**<br>
+Gameobject Returncode hinzugefügt<br>
+Returncodes werden noch nicht korrekt übertragen
+
 * **10.01.2017**<br>
 Bugfix durchgeführt <br>
 60fps wieder normal erreicht
