@@ -1,4 +1,9 @@
 ## v0.1 - Eru
+* **17.01.2017**<br>
+Gameobject Returncodes werden korrekt zurück gegeben<br>
+gfxLib - Fileloader implementiert<br>
+gfxLib - Fileloader erfolgreich getestet
+
 * **16.01.2017**<br>
 Gameobject Returncode hinzugefügt<br>
 Returncodes werden noch nicht korrekt übertragen
