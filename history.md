@@ -1,4 +1,8 @@
 ## v0.1 - Eru
+* **18.01.2017**<br>
+Polyvector Sprite mit Rotation hinzugefügt<br>
+Radio Button Basis hinzugefügt
+
 * **17.01.2017**<br>
 Gameobject Returncodes werden korrekt zurück gegeben<br>
 gfxLib - Fileloader implementiert<br>
