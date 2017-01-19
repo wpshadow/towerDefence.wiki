@@ -1,4 +1,12 @@
 ## v0.1 - Eru
+* **19.01.2017**<br>
+Radiobutton Gruppenauswahl gefixt<br>
+Radiobutton Textausgabe hinzugefügt<br>
+Radiobutton Textausrichtung gefixt<br>
+Text Offset X hinzugefügt<br>
+Text Alignment Bug in wpGUI_updateLabelText() gefixt<br>
+Buttons/Labels/Radiobuttons/Backgrounds erfolgreich getestet
+
 * **18.01.2017**<br>
 Polyvector Sprite mit Rotation hinzugefügt<br>
 Radio Button Basis hinzugefügt
