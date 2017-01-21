@@ -1,4 +1,7 @@
 ## v0.1 - Eru
+* **21.01.2017**<br>
+Button Color Bug gefixt<br>
+
 * **19.01.2017**<br>
 Radiobutton Gruppenauswahl gefixt<br>
 Radiobutton Textausgabe hinzugefügt<br>
