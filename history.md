@@ -2,7 +2,8 @@
 * **21.01.2017**<br>
 Button Color Bug gefixt<br>
 wpGUI Delete Element hinzugefügt<br>
-wpGUI Delete All hinzugefügt
+wpGUI Delete All hinzugefügt<br>
+language Loader hinzugefügt
 
 * **19.01.2017**<br>
 Radiobutton Gruppenauswahl gefixt<br>
