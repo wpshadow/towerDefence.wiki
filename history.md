@@ -1,4 +1,11 @@
 ## v0.1 - Eru
+* **24.01.2017**<br>
+language files können geladen werden<br>
+language Einträge können abgerufen werden<br>
+language Einträge können per ID abgerufen werden<br>
+vollständige Sprachpakete können geladen werden<br>
+Textzuweisungen können hinzugefügt werden
+
 * **21.01.2017**<br>
 Button Color Bug gefixt<br>
 wpGUI Delete Element hinzugefügt<br>
