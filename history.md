@@ -1,4 +1,12 @@
 ## v0.1 - Eru
+
+* **26.01.2017**<br>
+Textzuweisung gefixt<br>
+Textübergabe erfolgreich getestet<br>
+wpGUI - Element - Aktivierung hinzugefügt<br>
+Button deaktivierbar<br>
+restliche GUI - Elemente müssen nachgezogen werden
+
 * **24.01.2017**<br>
 language files können geladen werden<br>
 language Einträge können abgerufen werden<br>
