@@ -1,5 +1,12 @@
 ## v0.1 - Eru
 
+* **27.01.2017**<br>
+Button Animation Offset - Bug gefixt<br>
+Radio Button deaktivierbar<br>
+Label deaktivierbar<br>
+Background deaktivierbar
+
+
 * **26.01.2017**<br>
 Textzuweisung gefixt<br>
 Textübergabe erfolgreich getestet<br>
