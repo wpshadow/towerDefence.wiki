@@ -1,5 +1,9 @@
 ## v0.1 - Eru
 
+* **28.01.2017**<br>
+wpGUI Cutting Line hinzugefügt<br>
+Map Editor Grundstruktur hinzugefügt
+
 * **27.01.2017**<br>
 Button Animation Offset - Bug gefixt<br>
 Radio Button deaktivierbar<br>
