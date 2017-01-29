@@ -1,5 +1,15 @@
 ## v0.1 - Eru
 
+* **29.01.2017**<br>
+Language - Einstellungen angepaßt und erweitert<br>
+drawSprite2 PixelsizeGrößenfehler gefixt<br>
+Button - Animationen deaktiviert<br>
+Sprite - Zoom erfolgreich getestet<br>
+Testmap mit Testsprite erstellt<br>
+Testmap mit Punkten erfolgreich getestet<br>
+Testmap mit Testsprite erfolgreich getestet<br>
+wpGUI - Farbanpassungen mehrerer Elemente hinzugefügt
+
 * **28.01.2017**<br>
 wpGUI Cutting Line hinzugefügt<br>
 Map Editor Grundstruktur hinzugefügt
