@@ -1,5 +1,8 @@
 ## v0.1 - Eru
 
+* **30.01.2017**<br>
+map - File hinzugefügt
+
 * **29.01.2017**<br>
 Language - Einstellungen angepaßt und erweitert<br>
 drawSprite2 PixelsizeGrößenfehler gefixt<br>
