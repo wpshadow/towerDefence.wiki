@@ -1,7 +1,8 @@
 ## v0.1 - Eru
 
 * **30.01.2017**<br>
-map - File hinzugefügt
+map - File hinzugefügt<br>
+map - Basisfunktionen hinzugefügt
 
 * **29.01.2017**<br>
 Language - Einstellungen angepaßt und erweitert<br>
