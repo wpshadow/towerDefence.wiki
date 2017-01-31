@@ -1,5 +1,9 @@
 ## v0.1 - Eru
 
+* **31.01.2017**<br>
+map in Editor implementiert<br>
+map erfolgreich getestet
+
 * **30.01.2017**<br>
 map - File hinzugefügt<br>
 map - Basisfunktionen hinzugefügt
