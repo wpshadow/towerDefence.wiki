@@ -1,5 +1,9 @@
 ## v0.1 - Eru
 
+* **01.02.2017**<br>
+Bugfix in Größeneinstellung der Map im Editor<br>
+
+
 * **31.01.2017**<br>
 map in Editor implementiert<br>
 map erfolgreich getestet
