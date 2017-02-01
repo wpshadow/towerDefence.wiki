@@ -2,7 +2,8 @@
 
 * **01.02.2017**<br>
 Bugfix in Größeneinstellung der Map im Editor<br>
-
+Sonderzeichen - Bug beim Einlesen der Textkomponenten<br>
+Mouseover - gfx bei map eingefügt
 
 * **31.01.2017**<br>
 map in Editor implementiert<br>
