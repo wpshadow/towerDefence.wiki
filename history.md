@@ -1,5 +1,9 @@
 ## v0.1 - Eru
 
+* **02.02.2017**<br>
+Sonderzeichen - Bug behoben<br>
+Menüführung in Editor optimiert
+
 * **01.02.2017**<br>
 Bugfix in Größeneinstellung der Map im Editor<br>
 Sonderzeichen - Bug beim Einlesen der Textkomponenten<br>
