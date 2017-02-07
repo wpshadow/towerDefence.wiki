@@ -1,5 +1,11 @@
 ## v0.1 - Eru
 
+* **07.02.2017**<br>
+Rekursions - Prototypen getestet<br>
+Basis für Rekursioncheck in Map Editor eingebaut<br>
+Sprite - Tests erfolgreich durchgeführt<br>
+Hilfsfunktion für Sprites muss hinzugefügt werden >> [gfx Handler für MAP Modul](https://github.com/wpshadow/towerDefence/issues/21)
+
 * **02.02.2017**<br>
 Sonderzeichen - Bug behoben<br>
 Menüführung in Editor optimiert
