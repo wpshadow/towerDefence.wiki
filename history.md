@@ -1,5 +1,9 @@
 ## v0.1 - Eru
 
+* **08.02.2017**<br>
+Multilayer - Konzept mit externem Berater (SliverLive) besprochen<br>
+Multilayer - Test erfolgreich durchgeführt
+
 * **07.02.2017**<br>
 Rekursions - Prototypen getestet<br>
 Basis für Rekursioncheck in Map Editor eingebaut<br>
