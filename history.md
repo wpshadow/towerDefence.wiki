@@ -1,5 +1,10 @@
 ## v0.1 - Eru
 
+* **13.02.2017**<br>
+Spriteset Basis in Pixelformer aufgesetzt<br>
+Abmessungen der Tiles berechnet<br>
+Grundstruktur für alle Sets erstellt
+
 * **08.02.2017**<br>
 Multilayer - Konzept mit externem Berater (SliverLive) besprochen<br>
 Multilayer - Test erfolgreich durchgeführt
