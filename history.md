@@ -1,5 +1,9 @@
 ## v0.1 - Eru
 
+* **23.02.2017**<br>
+Automatische Sprites hinzugefügt<br>
+erster Test mit Sand_0 erfolgreich durchgeführt
+
 * **13.02.2017**<br>
 Spriteset Basis in Pixelformer aufgesetzt<br>
 Abmessungen der Tiles berechnet<br>
