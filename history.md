@@ -1,5 +1,8 @@
 ## v0.1 - Eru
 
+* **27.02.2017**<br>
+[Bugfix in Rekursion](https://github.com/wpshadow/towerDefence/issues/24)
+
 * **23.02.2017**<br>
 Automatische Sprites hinzugefügt<br>
 erster Test mit Sand_0 erfolgreich durchgeführt
